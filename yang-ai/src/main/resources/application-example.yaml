@@ -1,0 +1,29 @@
+
+# 请复制此文件为 application.yaml 并填写自己的配置信息
+spring:
+  application:
+    name: yang-ai
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        model: deepseek-r1:7b
+    openai:
+      base-url: https://dashscope.aliyuncs.com/compatible-mode
+      api-key: 请填写你的阿里云通义千问API_KEY
+      chat:
+        options:
+          model: qwen-max-latest
+      embedding:
+        options:
+          model: text-embedding-v3
+          dimensions: 1024
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/itheima?serverTimezone=Asia/Shanghai&useSSL=false&useUnicode=true&characterEncoding=utf-8
+    username: 你的数据库用户名(如root)
+    password: 你的数据库密码
+logging:
+  level:
+    org.springframework.ai: debug
+    hcxy.edu.cn.ai: debug
