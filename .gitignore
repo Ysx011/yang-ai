@@ -1,0 +1,6 @@
+.idea/
+*.yaml
+*.yml
+*.json
+*.pdf
+target/
