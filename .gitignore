@@ -1,3 +1,5 @@
 yang-ai/src/main/resources/application.yaml
 .idea/
 target/
+*.pdf
+*.pdf
